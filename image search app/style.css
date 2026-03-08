@@ -1,0 +1,89 @@
+/* ===== General Page Setup ===== */
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f7f9fc;
+  margin: 0;
+  padding: 20px;
+}
+
+/* ===== Search Section ===== */
+.search-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.search-bar {
+  width: 350px;
+  padding: 12px 18px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 17px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.search-bar:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 6px rgba(0, 123, 255, 0.4);
+}
+
+.search-btn {
+  padding: 12px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 17px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.search-btn:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+
+/* ===== Grid Layout ===== */
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); /* bigger cards */
+  justify-content: center;
+  align-items: start;
+  gap: 30px; /* space between cards */
+  max-width: 1200px; /* wider grid area */
+  margin: 0 auto; /* center the grid */
+}
+
+/* ===== Individual Cards ===== */
+.card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  padding: 20px; /* more padding for bigger feel */
+  transition: all 0.3s ease;
+}
+
+.card img {
+  width: 100%;
+  height: 230px; /* fixed height for bigger image */
+  object-fit: cover; /* maintain aspect ratio */
+  border-radius: 10px;
+}
+
+.card p {
+  margin-top: 12px;
+  font-size: 18px;
+  color: #333;
+  font-weight: 500;
+}
+
+/* ===== Hover Effect ===== */
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
